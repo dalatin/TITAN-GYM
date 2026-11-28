@@ -70,7 +70,7 @@ body {
 }
 
 .ar-text {
-    font-family: 'Cairo', sans-serif;
+    font-family: 'Cairo';
     font-size: 0.9em;
     color: var(--text-color);
     margin-bottom: var(--space-med);
