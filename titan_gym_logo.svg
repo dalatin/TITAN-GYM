@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 480" width="500" height="480" role="img" aria-label="Titan Gym Logo">
+  <title>Titan Gym Logo</title>
+
+  <!-- Barbell (Behind Shield) -->
+  <g id="barbell">
+    <!-- Left & Right Bar Shafts -->
+    <rect x="34" y="177" width="136" height="16" rx="4" fill="#2E3238" stroke="#E5A93C" stroke-width="2.5"/>
+    <rect x="330" y="177" width="136" height="16" rx="4" fill="#2E3238" stroke="#E5A93C" stroke-width="2.5"/>
+
+    <!-- Left Weight Plates -->
+    <g id="plates-left">
+      <!-- Inner Large Plate -->
+      <rect x="98" y="128" width="24" height="114" rx="7" fill="#2E3238" stroke="#141416" stroke-width="3"/>
+      <rect x="103" y="136" width="5" height="98" rx="2.5" fill="#F4F4F6" opacity="0.22"/>
+      <!-- Middle Plate -->
+      <rect x="72" y="142" width="21" height="86" rx="6" fill="#2E3238" stroke="#141416" stroke-width="3"/>
+      <rect x="76" y="149" width="4.5" height="72" rx="2" fill="#F4F4F6" opacity="0.22"/>
+      <!-- Outer Small Plate -->
+      <rect x="50" y="155" width="17" height="60" rx="5" fill="#2E3238" stroke="#141416" stroke-width="3"/>
+      <rect x="53.5" y="161" width="3.5" height="48" rx="1.75" fill="#E5A93C"/>
+      <!-- Collar / End Cap -->
+      <rect x="30" y="174" width="15" height="22" rx="3.5" fill="#E5A93C" stroke="#141416" stroke-width="2.5"/>
+    </g>
+
+    <!-- Right Weight Plates (Mirrored) -->
+    <g id="plates-right">
+      <!-- Inner Large Plate -->
+      <rect x="378" y="128" width="24" height="114" rx="7" fill="#2E3238" stroke="#141416" stroke-width="3"/>
+      <rect x="392" y="136" width="5" height="98" rx="2.5" fill="#F4F4F6" opacity="0.22"/>
+      <!-- Middle Plate -->
+      <rect x="407" y="142" width="21" height="86" rx="6" fill="#2E3238" stroke="#141416" stroke-width="3"/>
+      <rect x="419.5" y="149" width="4.5" height="72" rx="2" fill="#F4F4F6" opacity="0.22"/>
+      <!-- Outer Small Plate -->
+      <rect x="433" y="155" width="17" height="60" rx="5" fill="#2E3238" stroke="#141416" stroke-width="3"/>
+      <rect x="443" y="161" width="3.5" height="48" rx="1.75" fill="#E5A93C"/>
+      <!-- Collar / End Cap -->
+      <rect x="455" y="174" width="15" height="22" rx="3.5" fill="#E5A93C" stroke="#141416" stroke-width="2.5"/>
+    </g>
+  </g>
+
+  <!-- Shield -->
+  <g id="shield">
+    <!-- Outer Gold Shield -->
+    <path d="M 250 62 L 348 94 L 344 196 C 342 246, 304 282, 250 306 C 196 282, 158 246, 156 196 L 152 94 Z"
+          fill="#141416" stroke="#E5A93C" stroke-width="9" stroke-linejoin="round"/>
+    <!-- Inner Steel Rim -->
+    <path d="M 250 75 L 336 103 L 332 195 C 330 239, 297 271, 250 293 C 203 271, 170 239, 168 195 L 164 103 Z"
+          fill="none" stroke="#2E3238" stroke-width="4" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Spartan / Titan Helmet -->
+  <g id="helmet">
+    <!-- Helmet Dome -->
+    <path d="M 192 146 C 192 104, 218 84, 250 84 C 282 84, 308 104, 308 146 Z"
+          fill="#2E3238" stroke="#141416" stroke-width="3"/>
+    <!-- Subtle Dome Highlight -->
+    <path d="M 204 136 C 206 108, 224 94, 246 92 C 228 99, 214 114, 212 136 Z"
+          fill="#F4F4F6" opacity="0.18"/>
+
+    <!-- Top Crest / Plume -->
+    <polygon points="250,36 270,58 260,114 250,122 240,114 230,58"
+             fill="#E5A93C" stroke="#141416" stroke-width="3.5" stroke-linejoin="round"/>
+    <!-- Crest Right Facet -->
+    <polygon points="250,36 270,58 260,114 250,122"
+             fill="#141416" opacity="0.16"/>
+
+    <!-- Helmet Cheek Guards (Clean Single-Contour Visor Silhouette) -->
+    <!-- Left Cheek Guard -->
+    <path d="M 189 144 L 204 149 L 204 182 L 238 195 L 238 266 L 202 238 L 191 196 Z"
+          fill="#2E3238" stroke="#E5A93C" stroke-width="3.5" stroke-linejoin="round"/>
+    <!-- Right Cheek Guard (Mirrored) -->
+    <path d="M 311 144 L 296 149 L 296 182 L 262 195 L 262 266 L 298 238 L 309 196 Z"
+          fill="#2E3238" stroke="#E5A93C" stroke-width="3.5" stroke-linejoin="round"/>
+
+    <!-- Right Cheek Subtle Facet for Crisp 2D Depth -->
+    <polygon points="298,192 265,204 265,260 296,235 306,196"
+             fill="#141416" opacity="0.22"/>
+
+    <!-- Brow Ridge & Nose Guard (Gold Accent Overlay) -->
+    <path d="M 186 138 L 250 156 L 314 138 L 310 152 L 257 167 L 255 216 L 250 223 L 245 216 L 243 167 L 190 152 Z"
+          fill="#E5A93C" stroke="#141416" stroke-width="2.5" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Wordmark: TITAN (Custom Geometric Athletic Paths) -->
+  <g id="wordmark-titan" fill="#E5A93C">
+    <!-- T -->
+    <path d="M 88 332 L 150 332 L 146 346 L 127 346 L 127 396 L 111 396 L 111 346 L 92 346 Z"/>
+    <!-- I -->
+    <path d="M 162 332 L 188 332 L 185 342 L 183 342 L 183 386 L 185 386 L 188 396 L 162 396 L 165 386 L 167 386 L 167 342 L 165 342 Z"/>
+    <!-- T -->
+    <path d="M 198 332 L 260 332 L 256 346 L 237 346 L 237 396 L 221 396 L 221 346 L 202 346 Z"/>
+    <!-- A -->
+    <path fill-rule="evenodd" d="M 290 332 L 308 332 L 334 396 L 316 396 L 310 381 L 288 381 L 282 396 L 264 396 Z M 299 349 L 292 369 L 306 369 Z"/>
+    <!-- N -->
+    <path d="M 346 332 L 363 332 L 395 373 L 395 332 L 412 332 L 412 396 L 396 396 L 362 353 L 362 396 L 346 396 Z"/>
+  </g>
+
+  <!-- Wordmark: GYM (Clean Geometric Sans-Serif Paths) -->
+  <g id="wordmark-gym" fill="#F4F4F6">
+    <!-- G -->
+    <path d="M 194 416 C 181 416, 173 424, 173 435 C 173 446, 181 454, 194 454 C 204 454, 211 449, 212 440 L 212 432 L 194 432 L 194 439 L 204 439 C 203 444, 199 447, 194 447 C 186 447, 181 442, 181 435 C 181 428, 186 423, 194 423 C 199 423, 202 425, 204 428 L 211 424 C 208 419, 202 416, 194 416 Z"/>
+    <!-- Y -->
+    <path d="M 231 417 L 240 417 L 250 433 L 260 417 L 269 417 L 254 440 L 254 453 L 246 453 L 246 440 Z"/>
+    <!-- M -->
+    <path d="M 285 417 L 294 417 L 306 437 L 318 417 L 327 417 L 327 453 L 319 453 L 319 430 L 308 448 L 304 448 L 293 430 L 293 453 L 285 453 Z"/>
+  </g>
+</svg>

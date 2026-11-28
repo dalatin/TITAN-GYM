@@ -1,0 +1,109 @@
+@font-face {
+    font-family: 'Oswald';
+    src: url('fonts/Oswald-Bold.ttf') format('truetype');
+    font-weight: 700;
+}
+
+@font-face {
+    font-family: 'Barlow';
+    src: url('fonts/Barlow-Regular.ttf') format('truetype');
+    font-weight: 400;
+}
+
+@font-face {
+    font-family: 'Cairo';
+    src: url('fonts/Cairo-Regular.ttf') format('truetype');
+    font-weight: 400;
+}
+
+:root {
+    --primary-color: #141416;
+    --secondary-color: #2E3238;
+    --third-color: #E5A93C;
+    --text-color: #F4F4F6;
+    --base-font-size: 16px;
+    --space-small: 16px;
+    --space-med: 25px;
+}
+
+body {
+    margin: 0;
+    height: 100vh;
+    background-color: var(--primary-color);
+    background-image: url('أبو رقية.jpg');
+    background-size: cover;
+    background-position: center;
+    color: var(--text-color);
+    font-family: 'Barlow', sans-serif;
+    font-size: var(--base-font-size);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-box {
+    background-color: var(--secondary-color);
+    width: 380px;
+    padding: var(--space-med);
+    border-radius: 8px;
+    border-top: 4px solid var(--third-color);
+    text-align: center;
+}
+
+.logo {
+    width: 170px;
+    margin-bottom: var(--space-small);
+}
+
+.ar-text {
+    font-family: 'Cairo', sans-serif;
+    font-size: 0.9em;
+    color: var(--text-color);
+    margin-bottom: var(--space-med);
+}
+
+.input-group {
+    text-align: left;
+    margin-bottom: var(--space-small);
+}
+
+.input-group label {
+    display: block;
+    font-size: 0.9em;
+    margin-bottom: 6px;
+}
+
+.input-group input {
+    width: calc(100% - 26px);
+    padding: 10px 12px;
+    background-color: var(--primary-color);
+    border: 1px solid #444952;
+    border-radius: 5px;
+    color: var(--text-color);
+    font-family: 'Barlow', sans-serif;
+    font-size: 0.9em;
+}
+
+.login-btn {
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    background-color: var(--third-color);
+    color: var(--primary-color);
+    border: none;
+    border-radius: 5px;
+    font-family: 'Oswald', sans-serif;
+    font-size: 1.1em;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+@media (max-width: 600px) {
+    :root {
+        --base-font-size: 18px;
+    }
+
+    .login-box {
+        width: 85%;
+        padding: var(--space-small);
+    }
+}
