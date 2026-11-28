@@ -30,7 +30,7 @@ body {
     margin: 0;
     height: 100vh;
     background-color: var(--primary-color);
-    background-image: url('أبو رقية.jpg');
+    background-image: url('Images/أبو رقية.jpg');
     background-size: cover;
     background-position: center;
     color: var(--text-color);
