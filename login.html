@@ -1,32 +1,43 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ar" dir="rtl">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Titan Gym - Login</title>
-    <link rel="stylesheet" href="style.css">
+    <title>Titan Gym - تسجيل الدخول</title>
+    <link rel="stylesheet" href="main.css">
 </head>
-<body class="login-body">
+<body class="login-page">
 
-    <main class="login-box">
-        <img src="Images/الجيار.jpg" alt="Gyar" width="100%">
-        <img src="Images/titan_gym_logo.svg" alt="Gym Logo" class="logo">
+    <header class="header">
+        <a href="index.html">
+            <img src="Images/titan_gym_logo.svg" alt="Titan Gym" class="header-logo">
+        </a>
+        <nav class="nav">
+            <a href="index.html">الرئيسية</a>
+            <a href="login.html">تسجيل الدخول</a>
+            <a href="pricing.html">الاشتراكات</a>
+        </nav>
+    </header>
 
-        <p class="ar-text" dir="rtl">سجّل الدخول لمتابعة الاشتراك والتمارين</p>
+    <main class="login-wrapper">
+        <section class="login-card">
+            <img src="Images/titan_gym_logo.svg" alt="Titan Gym" class="login-logo">
+            <p class="login-description">سجّل الدخول لمتابعة الاشتراك والتمارين</p>
 
-        <form action="#" method="post">
-            <div class="input-group">
-                <label for="email">Email</label>
-                <input type="email" id="email" name="email" placeholder="email">
-            </div>
+            <form action="#" method="post">
+                <div class="input-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email">
+                </div>
 
-            <div class="input-group">
-                <label for="password">Password</label>
-                <input type="password" id="password" name="password" placeholder="password">
-            </div>
+                <div class="input-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" name="password">
+                </div>
 
-            <button type="submit" class="login-btn">Login</button>
-        </form>
+                <button type="submit" class="login-btn">Login</button>
+            </form>
+        </section>
     </main>
 
 </body>
